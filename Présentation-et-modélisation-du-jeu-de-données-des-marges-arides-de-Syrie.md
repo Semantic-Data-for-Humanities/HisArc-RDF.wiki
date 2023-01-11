@@ -4,11 +4,11 @@ Légendes
 
 
 
-||Proposition de création de classes et de propriétés spécifiques pour la modélisation des jeux de données archéologique et l’interface avec le thésaurus.|
+|![](https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/32/paint-brush.png)|Proposition de création de classes et de propriétés spécifiques pour la modélisation des jeux de données archéologique et l’interface avec le thésaurus.|
 | - | :- |
-||Rappels sur le modèle CIDOC CRM.|
-||Questions sur la modélisation des données|
-||Lien avec le thésaurus et la terminologie|
+|![](https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/32/puzzle-piece.png)|Rappels sur le modèle CIDOC CRM.|
+|![](https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/32/question-circle.png)|Questions sur la modélisation des données|
+|![](https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/32/book.png)|Lien avec le thésaurus et la terminologie|
 
 Les individus sont des aménagements et des structures hydrauliques, considérés comme des  unités archéologiques (UNAR) composantes d’un site archéologique. La notion d’unités archéologiques recouvre un type de structure hydraulique avec une attribution chrono-culturelle (datation). La classe **E22 Man Made Object** est utilisée pour les artefacts (objets fabriqués par l’homme et transportables) et la classe **E25 Man Made Feature** semble bien adaptée à la notion de « fait archéologique », considéré comme une « trace de l’activité humaine » non transportable. Le fait archéologique correspond à une structure identifiable d’un point de vue technique ou fonctionnel, par exemple un mur, un puits ou un canal. L’ensemble se place à un niveau supérieur au fait et permet de regrouper des faits qui ont fonctionné ensemble, par exemple un aqueduc, une maison, un atelier. Il est désigné par la classe **C17 Built Work** de l’ontologie HistDMI. Enfin la classe **C13 Geographical Place**, de la même ontologie, est utilisée pour décrire les sites archéologiques.
 
