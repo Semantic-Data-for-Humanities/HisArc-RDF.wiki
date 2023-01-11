@@ -1,11 +1,8 @@
 Rédaction : Emmanuelle Perrin (Archéorient CNRS) 02/12/2020 Compléments 30/09/2021 : EP, VA, FB
 
-Légendes 
-
-
-
+|Symbole|Fonction|
+| - | - |
 |![](https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/32/paint-brush.png)|Proposition de création de classes et de propriétés spécifiques pour la modélisation des jeux de données archéologique et l’interface avec le thésaurus.|
-| - | :- |
 |![](https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/32/puzzle-piece.png)|Rappels sur le modèle CIDOC CRM.|
 |![](https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/32/question-circle.png)|Questions sur la modélisation des données|
 |![](https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/32/book.png)|Lien avec le thésaurus et la terminologie|
