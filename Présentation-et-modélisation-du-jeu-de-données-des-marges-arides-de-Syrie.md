@@ -17,7 +17,7 @@ Par ailleurs, la colonne C regroupe trois grands "types" d'individus  définis d
 
 Travail préliminaire : regrouper ces individus et créer à la volée des identifiants pour chaque objet unique repéré. Puis voir les propriétés de ces objets.
 
-Proposition : utiliser Prov-O (https://www.w3.org/TR/prov-o/) pour documenter la provenance des informations des objets uniques. (ex : Objet id obj1 provient de la concaténation de plusieurs individus avec leur id propres).
+Proposition : utiliser [Prov-O](https://www.w3.org/TR/prov-o/) pour documenter la provenance des informations des objets uniques. (ex : Objet id obj1 provient de la concaténation de plusieurs individus avec leur id propres).
 
 Espaces de noms utilisés : crm:CIDOC CRM 6.2 ; sdh:SDHSS ongoing
 
@@ -71,8 +71,6 @@ Commentaire VA : J'ai l'impression qu'il s'agit ici plutôt d'un type que d'une 
 
 - Localisation de l'unité archéologique
 
-
-
 |*~~Sujet~~*|*~~Prédicat~~*|*~~Objet~~*|
 | - | - | - |
 |~~Classe (Entité)~~|~~Relation (Propriété)~~|~~Classe (Entité)~~|
@@ -84,7 +82,6 @@ Commentaire VA : J'ai l'impression qu'il s'agit ici plutôt d'un type que d'une 
 ~~**Thésaurus :** Sites et subdivisions des sites archéologiques comme Geographical Place Type.~~
 
 Décision 20210930 : On utilise sdh:C15 Geographical Location. Contenu de la colonne E41 Appellation.
-
 
 |*Sujet*|*Prédicat*|*Objet*|
 | - | - | - |
@@ -115,6 +112,7 @@ Puis lien vers E24 comme colonne D.
 |C13 Geographical Place (site)|P2 has type (is type of)|E55 Type|
 
 ![](https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/32/question-circle.png) Comment exprimer la localisation dans une zone bioclimatique  ? Faut-il passer par E55 Type ?!
+
 ![](https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/32/book.png) **Thésaurus :** zones bioclimatiques![](Aspose.Words.b5fd7956-d3eb-4802-9a31-11def440e962.010.png)
 
 Commentaire VA : voir quelle classe pourrait le mieux convenir à une zone bioclimatique. Notons aussi que tous les objets du corpus sont situés dans la même zone bioclimatique.
