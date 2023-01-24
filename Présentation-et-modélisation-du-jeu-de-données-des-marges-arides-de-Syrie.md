@@ -43,6 +43,7 @@ Commentaire VA : Je propose qu'on traite cette colonne comme une métadonnée et
 | - | - | - |
 |Classe (Entité)|Relation (Propriété)|Classe (Entité)|
 |E24 Physical Man-Made Thing (validation 20210930)|P48 has preferred identifier (is preferred identifier of)|E42 Identifier|
+
 Voir cas particuliers dans les individus comme « mare ».
 
 **Colonne C**
