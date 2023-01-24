@@ -427,7 +427,7 @@ Commentaire VA : Il n'est peut-être pas utile de passer par Built Work ou alors
 |*Sujet*|*Prédicat*|*Objet*|
 | - | - | - |
 |Classe (Entité)|Relation (Propriété)|Classe (Entité)|
-|crm:E24 Physical Man-Made Thing|~~P101 had as general use (was use of)~~P2 has type|E55 Type|
+|crm:E24 Physical Man-Made Thing|~~P101 had as general use (was use of)~~ P2 has type|E55 Type|
 
 
 Commentaire VA : Distinguer entre l'usage et le type. Certaines colonnes sont des dimensions.
