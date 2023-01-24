@@ -1,10 +1,8 @@
-## Jeu de données Marges arides
-
-### Accès
+## Accès
 
 <https://sharedocs.huma-num.fr/wl/?id=eu8XY74if5sOG7352tY0KKJ1lOL3fmfv>
 
-### Description du jeu de données « Marges arides de Syrie du Nord », base de données PaléoSyr
+## Description du jeu de données « Marges arides de Syrie du Nord », base de données PaléoSyr
 
 La mission de prospection géo-archéologique « Marges arides de la Syrie
 du Nord » s\'est déroulée de 1995 à 2010 sous la direction de Bernard
@@ -88,7 +86,7 @@ daté en fonction d\'autres sites de même type.
 -   Inscription
 -   Analyse archéométrique
 
-#### Bibliographie
+## Bibliographie
 
 -   ROUSSET, Marie-Odile (dir.) et al., *Habitat et environnement :
     Prospections dans les marges arides de la Syrie du Nord*, Lyon : MOM
