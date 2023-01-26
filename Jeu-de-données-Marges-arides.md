@@ -1,6 +1,6 @@
 ## Accès
 
-<https://sharedocs.huma-num.fr/wl/?id=eu8XY74if5sOG7352tY0KKJ1lOL3fmfv>
+https://sharedocs.huma-num.fr/index.php/f/13680170
 
 ## Description du jeu de données « Marges arides de Syrie du Nord », base de données PaléoSyr
 
