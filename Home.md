@@ -7,7 +7,7 @@ Site principal du projet : [https://dataforhumanities.org/projects/hisarc-rdf](h
 ## Présentation des jeux de données
 
 - [Archeodunum](https://github.com/Semantic-Data-for-Humanities/HisArc-RDF/wiki/Jeu-de-donn%C3%A9es-Archeodunum)
-- [Bibracte](https://github.com/Semantic-Data-for-Humanities/HisArc-RDF/wiki/Jeu-de-donn%C3%A9es-Bibracte)(
+- [Bibracte](https://github.com/Semantic-Data-for-Humanities/HisArc-RDF/wiki/Jeu-de-donn%C3%A9es-Bibracte)
 - [Marges arides](https://github.com/Semantic-Data-for-Humanities/HisArc-RDF/wiki/Jeu-de-donn%C3%A9es-Marges-arides)
 
 ## Alignement des modèles
